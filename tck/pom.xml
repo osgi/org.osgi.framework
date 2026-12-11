@@ -18,7 +18,7 @@
 	     tck.bndrun files read the same properties: a bump here (by hand or
 	     by Dependabot) changes the poms and the runs together. -->
 	<properties>
-		<equinox.version>3.24.300</equinox.version>
+		<equinox.version>3.25.0</equinox.version>
 		<osgi-tck-support.version>0.0.1-SNAPSHOT</osgi-tck-support.version>
 		<org.osgi.resource.version>1.0.1</org.osgi.resource.version>
 	</properties>
